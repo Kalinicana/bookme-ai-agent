@@ -1,0 +1,9 @@
+.env
+secrets/
+reports/*.json
+reports/*.md
+__pycache__/
+.pytest_cache/
+.venv/
+*.pyc
+

@@ -1,0 +1,10 @@
+langchain
+langchain-openai
+langchain-ollama
+langchain-core
+firebase-admin
+python-dotenv
+pydantic
+rich
+pytest
+
